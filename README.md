@@ -107,7 +107,7 @@ for i in range(50):
     clear_output(wait=True)
     plt.imshow(frame_rgb)
     plt.axis('off')
-    plt.show()
+    plt.show() 
     time.sleep(0.05)
 
 cap.release()
